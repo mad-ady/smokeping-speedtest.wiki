@@ -24,7 +24,7 @@ Here’s the relevant (/`opt/smokeping/etc/config`) bits to get smokeping multih
  probe = speedtest-download
  server = 6344
  measurement = download
- #Smokeping expects "host=dummy.com" to resolve to an IP, or it will complain.
+ #Smokeping expects "host=aabbcc.com" to resolve to an IP, or it will complain.
  host = Tata Pune 
 
  +++ Bharti_Airtel_Mumbai_Down
