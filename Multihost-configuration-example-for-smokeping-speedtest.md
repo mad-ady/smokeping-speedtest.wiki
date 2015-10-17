@@ -116,4 +116,4 @@ host = /Speedtest/Upload/Tata_Technologies_Pune_Up \
 
 ___
 
-Wait 3 hours for graphs to be generated.
+Wait 3 hours for the graphs to show up.
