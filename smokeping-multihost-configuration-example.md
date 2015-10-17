@@ -24,7 +24,7 @@ Here’s the relevant (/`opt/smokeping/etc/config`) bits to get smokeping multih
  probe = speedtest-download
  server = 6344
  measurement = download
- host = Tata Pune
+ host = Tata Pune #Smokeping expect this to resolve to an IP, it won't fail in any case
 
  +++ Bharti_Airtel_Mumbai_Down
  title = Bharti Airtel Mumbai [120 km]
