@@ -58,8 +58,10 @@ Here’s the relevant (/`opt/smokeping/etc/config`) bits to get smokeping multih
 menu = MultiHost
 title = Overall Download Performance
 host = /Speedtest/Download/Tata_Technologies_Pune_Down \
-/Speedtest/Download/Bharti_Airtel_Mumbai_Down /Speedtest/Download/Bharti_Airtel_Hyderabad_Down \
-/Speedtest/Download/Bharti_Airtel_Chennai_Down /Speedtest/Download/Bharti_Airtel_Kolkata_Down
+/Speedtest/Download/Bharti_Airtel_Mumbai_Down \
+/Speedtest/Download/Bharti_Airtel_Hyderabad_Down \
+/Speedtest/Download/Bharti_Airtel_Chennai_Down \
+/Speedtest/Download/Bharti_Airtel_Kolkata_Down
 
 
  ++ Upload
@@ -104,8 +106,10 @@ host = /Speedtest/Download/Tata_Technologies_Pune_Down \
 +++ MultiHost
 menu = MultiHost
 title = Overall Upload Performance
-host = /Speedtest/Upload/Tata_Technologies_Pune_Up /Speedtest/Upload/Bharti_Airtel_Mumbai_Up \
-/Speedtest/Upload/Bharti_Airtel_Hyderabad_Up /Speedtest/Upload/Bharti_Airtel_Chennai_Up \
+host = /Speedtest/Upload/Tata_Technologies_Pune_Up \
+/Speedtest/Upload/Bharti_Airtel_Mumbai_Up \
+/Speedtest/Upload/Bharti_Airtel_Hyderabad_Up \
+/Speedtest/Upload/Bharti_Airtel_Chennai_Up \
 /Speedtest/Upload/Bharti_Airtel_Kolkata_Up
 
 </pre>
